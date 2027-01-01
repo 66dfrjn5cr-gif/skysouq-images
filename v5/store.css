@@ -98,7 +98,7 @@ main .text-red-800,main .text-red-800 *,main [class*="total-sold"],main [class*=
 /* شريط الجوال السفلي */
 .mobile-bottom-bar{border-color:#dfd1b9!important}
 .mobile-bottom-bar a,.mobile-bottom-bar button,.mobile-bottom-bar i,.mobile-bottom-bar span:not([class*="badge"]){color:#34210f!important}
-@media(max-width:760px){#sq #sq-route{left:auto;right:18px;transform:none;gap:20px;font-size:14px}#sq #sq-route i{width:14vw}}
+@media(max-width:760px){#sq #sq-route{left:auto!important;right:18px!important;transform:none!important;gap:20px!important;font-size:14px!important}#sq #sq-route i{width:14vw!important;flex:none}}
 
 /* الطلبات والتقييمات: بطاقات صعود */
 #sq-proof{font:400 16px/1.7 Alexandria,Tahoma,sans-serif;color:#34210f;background:linear-gradient(100deg,#d3cec7,#dcc39c 80%);padding:clamp(52px,7vw,96px) 0 44px;margin:60px 0 -60px;overflow:hidden}
