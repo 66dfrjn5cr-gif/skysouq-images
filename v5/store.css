@@ -86,7 +86,7 @@ main .magnify-wrapper img,main .slide--one-fourth img{mix-blend-mode:multiply}
 .s-block--faqs *{color:#34210f!important}.s-block--faqs label::before,.s-block--faqs label::after,.s-block--faqs label span{background-color:#ead9ba!important}
 
 #sq{z-index:0}
-.site-header__bar-outer{z-index:40!important}
+.site-header__bar-outer{position:relative!important;z-index:40!important}
 .s-product-card-entry .sq-fit{object-fit:contain!important;padding:8%!important}
 #sq #sq-b1 .sq-tag{color:#34210f}
 
